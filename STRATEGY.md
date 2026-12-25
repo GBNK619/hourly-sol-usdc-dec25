@@ -86,3 +86,5 @@ rally where breakouts lag a fully invested baseline.
   max-drawdown guardrail is protected mainly by the stops and the halt, not
   by diversification.
 - Past dev-window behaviour says nothing about the sealed forward window.
+
+Validated locally before submission.
